@@ -1,0 +1,32 @@
+Spotbook desktop software — proprietary license
+
+Copyright (c) Spotbook. All rights reserved.
+
+This repository and any files in it (including Spotbook.exe and other binaries)
+are proprietary software. They are not open source.
+
+You may run the official compiled application only as part of the Spotbook
+service, under the Spotbook User Agreement (Terms) published on the Spotbook
+website. https://spotbook.pro/terms
+
+You may not, and you may not allow anyone else to:
+
+- decompile, disassemble, reverse engineer, or otherwise derive source code
+  from the software;
+- extract, reconstruct, copy, study, or use any source code, object code,
+  internal data, protocols, or other internals obtained by such means;
+- modify, translate, or create derivative works from the software;
+- redistribute, sublicense, sell, rent, or host the software or any part of it.
+
+Any source code, if obtained, remains the exclusive property of Spotbook and
+must not be used for any purpose.
+
+These restrictions apply to the maximum extent permitted by applicable law.
+Mandatory statutory rights that cannot be waived (including limited reverse
+engineering where a law expressly requires it and cannot be excluded) are not
+taken away.
+
+The software is provided “as is”, without warranty of any kind.
+
+If this license conflicts with the Spotbook User Agreement, the User Agreement
+prevails for use of the service.
